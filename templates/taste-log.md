@@ -4,7 +4,7 @@ One line per decision the owner made, with the date. Agents read this before tou
 
 Format: `- <rule> (<date>)`
 
-## Seed examples (keep the ones you agree with, delete the rest)
+## Example opinions (one team's taste: keep the ones you agree with, delete the rest)
 - Buttons carry no caption underneath; the difference between two buttons goes in the label and the icon.
 - Share on a detail page is a round icon beside the title, never a large button below.
 - A hero holds one title row with at most one icon action at its end.
